@@ -1,5 +1,7 @@
 # Placard from 3026: Explain a 2026 Household Object to Future Archaeologists
 
+make.fun entry for [Placard from 3026: Explain a 2026 Household Object to Future Archaeologists](https://make.fun/bounty/u-carbon-forge-placard-from-3026-explain-a-2026-c01238ae).
+
 make.fun entry: one deadpan, funny museum wall card from the year
 3026 explaining an ordinary 2026 household object (280 characters
 at most).
